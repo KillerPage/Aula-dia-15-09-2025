@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pousada Mar & Sol</title>
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+  <div class="animated-bg"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Pousada <span class="text-accent">Mar & Sol</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Mais</a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="contato.html">Contato</a></li>
+              <li><a class="dropdown-item" href="cadastro.html">Cadastro</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="btn btn-accent ms-lg-3" href="#reservasModal" data-bs-toggle="modal">
+              <i class="bi bi-calendar-check"></i> Reservar
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CAROUSEL -->
+  <header id="heroCarousel" class="carousel slide mt-5 pt-4" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://images.unsplash.com/photo-1603052875620-99a3a1031785?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Vista da pousada">
+        <div class="carousel-caption text-start">
+          <h1 class="fw-bold">Bem-vindo à Pousada Mar & Sol</h1>
+          <p>Conforto, lazer e natureza em um só lugar.</p>
+          <a class="btn btn-accent btn-lg" href="#reservasModal" data-bs-toggle="modal">Reservar agora</a>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1560185127-6c1567d43249?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Suíte aconchegante">
+        <div class="carousel-caption text-start">
+          <h1 class="fw-bold">Suítes aconchegantes</h1>
+          <p>Design moderno e uma vista inesquecível para o mar.</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Piscina da pousada">
+        <div class="carousel-caption text-start">
+          <h1 class="fw-bold">Relaxe e aproveite</h1>
+          <p>Piscina, praia e natureza para momentos inesquecíveis.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </header>
+
+  <!-- SOBRE NÓS -->
+  <section class="py-5 text-light bg-dark bg-opacity-75">
+    <div class="container">
+      <h2 class="mb-4">Sobre Nós</h2>
+      <p>A <strong>Pousada Mar & Sol</strong> está localizada em Angra dos Reis, oferecendo conforto, tranquilidade e contato direto com a natureza. Nossa missão é proporcionar experiências inesquecíveis para famílias, casais e amigos, com atendimento personalizado e estrutura completa de lazer.</p>
+      <ul class="list-unstyled fw-semibold mt-3">
+        <li>• Suítes modernas com vista para o mar</li>
+        <li>• Café da manhã com produtos locais</li>
+        <li>• Piscina, redes e áreas de lazer</li>
+        <li>• Pacotes personalizados e passeios turísticos</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="mb-4 text-light">Nossos Serviços</h2>
+      <div class="row g-4">
+        <div class="col-md-4 text-center text-light">
+          <i class="bi bi-house-door-fill display-3 text-accent"></i>
+          <h5 class="mt-3">Acomodações Confortáveis</h5>
+          <p>Suítes equipadas com conforto, ar-condicionado e Wi-Fi.</p>
+        </div>
+        <div class="col-md-4 text-center text-light">
+          <i class="bi bi-cup-hot display-3 text-accent"></i>
+          <h5 class="mt-3">Café da Manhã Premium</h5>
+          <p>Sabores locais, frutas frescas e produtos artesanais.</p>
+        </div>
+        <div class="col-md-4 text-center text-light">
+          <i class="bi bi-umbrella-beach display-3 text-accent"></i>
+          <h5 class="mt-3">Lazer e Natureza</h5>
+          <p>Piscina, redes, passeios e trilhas em meio à natureza.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="py-5 bg-dark bg-opacity-50">
+    <div class="container">
+      <h2 class="mb-4 text-light">Galeria</h2>
+      <div class="row g-3">
+        <div class="col-6 col-md-3">
+          <img src="https://images.unsplash.com/photo-1560185127-6c1567d43249?auto=format&fit=crop&w=800&q=60" class="img-fluid rounded shadow-sm hover-scale" alt="Imagem 1">
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=60" class="img-fluid rounded shadow-sm hover-scale" alt="Imagem 2">
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="https://images.unsplash.com/photo-1603052875620-99a3a1031785?auto=format&fit=crop&w=800&q=60" class="img-fluid rounded shadow-sm hover-scale" alt="Imagem 3">
+        </div>
+        <div class="col-6 col-md-3">
+          <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=60" class="img-fluid rounded shadow-sm hover-scale" alt="Imagem 4">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 text-light text-center bg-dark">
+    <div class="container">
+      <p class="mb-0">© <span id="year"></span> Pousada Mar & Sol — Angra dos Reis, RJ</p>
+    </div>
+  </footer>
+
+  <!-- MODAL DE RESERVA -->
+  <div class="modal fade" id="reservasModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Reservar estadia</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form id="reservaForm">
+            <div class="mb-3">
+              <label class="form-label">Nome</label>
+              <input class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" required>
+            </div>
+            <div class="row">
+              <div class="col-6 mb-3">
+                <label class="form-label">Check-in</label>
+                <input type="date" class="form-control" required>
+              </div>
+              <div class="col-6 mb-3">
+                <label class="form-label">Check-out</label>
+                <input type="date" class="form-control" required>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-accent w-100">Enviar reserva</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/scripts.js"></script>
+</body>
+</html>

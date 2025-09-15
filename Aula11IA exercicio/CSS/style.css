@@ -1,0 +1,48 @@
+/* Texto geral mais legível */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    color: #f0f0f0; /* mais suave que branco puro */
+  }
+  
+  /* Carousel */
+  .carousel-caption {
+    background: rgba(0,0,0,0.6); /* escurece o fundo atrás do texto */
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-shadow: 1px 1px 5px #000; /* adiciona sombra para destaque */
+  }
+  
+  /* Seções de texto */
+  section {
+    color: #f0f0f0; /* mais suave e legível */
+  }
+  
+  section h2, section h3 {
+    color: #ffd60a; /* títulos chamativos */
+    text-shadow: 1px 1px 3px #000;
+  }
+  
+  /* Cards e boxes */
+  .card, .highlight-card {
+    background: rgba(0,0,0,0.7); /* fundo escuro semi-transparente */
+    color: #f0f0f0;
+  }
+  
+  /* Botões */
+  .btn-accent {
+    background: #ffd60a;
+    color: #0d1b2a;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: all .3s ease;
+  }
+  .btn-accent:hover {
+    background: #ffc300;
+    transform: scale(1.05);
+  }
+  
+  /* Texto em galerias ou sobre imagens */
+  .hover-scale + p, .carousel-caption p {
+    text-shadow: 1px 1px 4px #000; /* sempre legível sobre imagens */
+  }
+  
